@@ -1,0 +1,5 @@
+name: "image_prompt_craft"
+title: "Image Prompt Craft"
+description: "Lock a character's identity with brief-expansion and reference sheets, edit with preservation-first prompts, and pick the right image model and prompting pattern per job."
+category: "Creation"
+include_in_prompt: true
