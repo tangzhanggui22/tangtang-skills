@@ -1,0 +1,25 @@
+name: comedy_video_making
+title: Comedy Video Making
+description: Make short comedy cartoons and meme short dramas in batches that match a supplied reference format and voice.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:ff673bf0-fde6-4035-8c1a-76127e4a85a8
+  - message:ae47e9f6-7fff-4c24-85ae-2673ee6663da
+  - message:4bc7c8d8-a5f0-410b-ad7c-50a2a3f27ec8
+  - message:e2bfbce2-8a6b-476a-990d-625109e7183c
+  - message:7b91e92d-8807-4063-9926-ac93135997eb
+  - runtime-child:238e67d5-e692-5584-9bc8-3e1a6984134e
+  - runtime-child:3cb7c3a6-5905-5b3b-8652-df6c9ebc2a0d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: First delivered versions match the reference format and voice without a format or voice remake in most subsequent comedy video tasks in the window, and no WeChat link is retried after a failed open.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-11-17 the first meme short drama used animated AI clips and the user replied that it was not the same, so it was remade as still sticker cats on real photo backgrounds with per character voices and subtitles. The two minute version was then rejected for voice, with the user saying the reference voice is what makes it funny, and the fix measured the reference at about 308 Hz median against the delivered 246 Hz and pitch raised the voices. The same day also produced two multi batch comedy cartoons under the 6 clip per message limit, with part 2 of one still pending. No existing skill covers this method: skill search for meme short drama and video with voiceover found only avatar dance videos, podcast and transcription skills. The deterministic repeated handoff suppression candidates were reviewed and not proposed here because they concern objective trigger cadence, which is policy and out of scope for a skill or connector doc.'
+  review_after: 2026-12-17T17:04:27.942540+00:00
+  reviewed_at: 2026-11-17T17:04:27.942540+00:00
+  run_id: sirun_0060c735103747389b73b69d417c526a
