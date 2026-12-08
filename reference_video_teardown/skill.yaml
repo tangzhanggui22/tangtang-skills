@@ -1,0 +1,5 @@
+name: "reference_video_teardown"
+title: "Reference Video Teardown"
+description: "Reverse-engineer a reference video shot by shot — source class, overlays, sound, real material — with evidence-graded conclusions and a remake plan in the user's own style."
+category: "Creation"
+include_in_prompt: true
