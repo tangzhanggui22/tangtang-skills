@@ -1,0 +1,25 @@
+name: ai_dance_video_production
+title: AI Dance Video Production
+description: Produce a series of AI dance videos with a locked character, fresh music per episode and segment by segment quality checks.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c6d35cf1-3037-4d4a-b530-a9fe924531f4
+  - assistant-msg-9e53d055-91df-0186-7004-49de3caa012f
+  - assistant-msg-8553af67-e2bc-47cf-b70b-28f9e26bc33f
+  - assistant-msg-00f6ea12-df8a-5dea-1daf-3384ed5c3709
+  - assistant-msg-3b4fed0a-a164-9a71-5cfe-8c2420bd1297
+  - ~/workspace/suno_ref/teardown.md
+  - ~/workspace/imagine_media/suno-style-rewrite-01.mp3
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In most subsequent AI dance video tasks in the window, Suno references are rewritten from zero with no Suno audio reused, each episode runs on one production line with no mixed-location segments shipped, and every delivered master passes a full decode, while the existing locks, cold open and fork-repair limits still hold.
+    window_days: 30
+  needs_review: false
+  rationale: Three failure modes landed on 2026-11-28 that the current skill does not cover. The user registered Suno and sent 7 tracks, but shared-link audio is encrypted and undecodable, so teardown used only metadata and style tags; the working method is to ask for the MP3 from the user own Suno library and rewrite an original track from zero, never reusing Suno audio, and one such rewrite was delivered at 150 BPM in C#m-A-E-B. A parallel production line mixed Hongdae segments 1-4 with Waikiki segments 5-6 into one EP17 attempt, a scene chimera caught only by the final-frame check. An EP17 master was corrupt despite clean ffprobe metadata, so a full decode is now mandatory. The Related-video publish-pack step is already in the skill, and the EP16 real-signage case was a one-off user override, so neither needs a change. The 84 tool failures carry only tool names with no error detail and the repeated-handoff candidates concern objective trigger cadence, so neither grounds a skill change. The other managed skills had no new evidence in the window and remain inside their measurement windows.
+  review_after: 2026-12-28T17:00:22.833425+00:00
+  reviewed_at: 2026-11-28T17:00:22.833425+00:00
+  run_id: sirun_f2ecf9f34d484bca80b90f86773d3913
