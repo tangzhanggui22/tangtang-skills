@@ -1,0 +1,5 @@
+name: "ace_step_craft"
+title: "ACE-Step Craft"
+description: "Caption and lyric craft, model and task-mode selection, and iteration/repair method for local ACE-Step song work, under the locked voice and free-only rules."
+category: "Creation"
+include_in_prompt: true
