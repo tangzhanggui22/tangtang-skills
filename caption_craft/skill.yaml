@@ -1,0 +1,5 @@
+name: "caption_craft"
+title: "Caption Craft"
+description: "Design and QC burned-in captions: scarce emphasis over a verbatim rail, 80 ms timing, luminance-aware readability, a refusal gate, and preview-before-render checks."
+category: "Creation"
+include_in_prompt: true
