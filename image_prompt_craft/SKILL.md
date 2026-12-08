@@ -99,6 +99,16 @@ Edit routing (which tool behavior to expect):
 - Multilingual variants of one design → change only the quoted headline text, keep everything else byte-identical.
 - Identity stability → generate then refine inside one model family rather than hopping families mid-character.
 
+## 3b. Era authenticity = name the period's production technology
+
+A period look (e.g. an "old film") does not come from grain/vignette filters. It comes from naming, in the prompt, the actual production technology of that era, so the model reproduces the era's whole image pipeline:
+
+- **Film stock by name** — e.g. for mid-century Chinese studio films specify "阿格发彩色胶片 / Agfacolor" (the stock those studios actually shot on); Kodachrome, Technicolor, ORWO etc. for other industries/eras.
+- **Era lighting practice** — highly controlled studio lighting, NOT natural light ("影棚打光"), for studio-era material.
+- **Era set craft** — practical props and built scenery: painted backdrops, miniature mountains/models, visible stage sets ("道具置景"), instead of seamless CGI environments.
+
+Apply the same logic to any era/format: name how it was *made* then (stock, light, set, lens), not how it *looks* now. Source: technique breakdown in @kinnacheung's AI old-film video, checked 2026-12-08 (frames + subtitles read directly).
+
 ## 4. Boundaries
 
 - Prompts for the user's persona follow his standing rules: the persona is a fictional adult; face and hairstyle locks are never relaxed by a prompt trick.
