@@ -1,0 +1,5 @@
+name: "youtube_packaging"
+title: "YouTube Packaging"
+description: "Titles, descriptions, hooks, and thumbnail briefs for the user's channels: formula-tagged title variants, the title-thumbnail word split, and the Shorts-to-long funnel built in."
+category: "Creation"
+include_in_prompt: true
