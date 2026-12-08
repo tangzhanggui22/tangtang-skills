@@ -1,0 +1,23 @@
+name: long_form_narrated_video
+title: Long Form Narrated Video
+description: Produce a long narrated video episode from an approved script, with a short sample approved first, a tested voice and moving footage.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c38145a6-6ee2-4503-aa1c-79ca508c8b03
+  - message:e2804eb7-6718-4f68-a096-6ee9bd22fa88
+  - message:dfc439b5-53e3-4c31-8e44-33a2ad7c41cd
+  - message:9a5cebdf-bc80-43bb-81ec-e2fb724a55f3
+  - message:479738ca-b03f-4b8e-a203-4864001d2002
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In most subsequent long-form narrated video tasks in the window, a short sample is approved before the full episode is built, and no full episode is rejected outright for format or voice.
+    window_days: 30
+  rationale: 'On 2026-11-26 the first long-form narrated episode was built in full before any format check: a 31 minute 42 second video with static images and one flat AI voice, and the user rejected the whole thing with a two-word verdict after first saying the video was not good. The agent then rebuilt as a 3 minute sample with real moving footage, about 35 shots averaging 5 seconds, a tested low male voice chosen from 4 candidates, one archival photo with a date label, and low rumble and wind sound, and full-episode production waited on the user''s verdict on that sample. The user now has a 20-episode script stockpile, so this full-build-then-reject pattern would repeat per episode unless the sample-first gate is codified. No existing skill covers it: generate_podcast is audio-only and aimed at 5 to 15 minute episodes, and comedy_video_making covers short vertical comedy cartoons and meme dramas. The other candidates were checked and rejected: the repeated handoff suppressions concern objective trigger cadence, which is policy and out of scope for a skill or connector doc, and the 11 subagent and tool failures in the window carry only tool names with no error detail, so no mechanism can be grounded in them.'
+  needs_review: false
+  review_after: 2026-12-26T17:02:04.424133+00:00
+  reviewed_at: 2026-11-26T17:02:04.424133+00:00
+  run_id: sirun_4c96f91e79d249318ded30d477099b36
