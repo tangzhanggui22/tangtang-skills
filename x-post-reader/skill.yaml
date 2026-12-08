@@ -1,0 +1,5 @@
+name: "x_post_reader"
+title: "X Post Reader"
+description: "Read public X posts, threads, replies, timelines, and profiles as clean Markdown when a post link or author handle is available."
+category: "Work and knowledge"
+include_in_prompt: true
