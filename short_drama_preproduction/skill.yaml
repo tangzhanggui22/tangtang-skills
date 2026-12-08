@@ -1,0 +1,5 @@
+name: "short_drama_preproduction"
+title: "Short Drama Pre-production"
+description: "Model-agnostic short-drama pre-production: opening locks, character/scene/prop ledgers, stable-ID storyboards, dialogue naturalization and speech-rate checks, prompt lint and delivery gates."
+category: "Creation"
+include_in_prompt: true
