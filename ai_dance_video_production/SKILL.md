@@ -10,7 +10,7 @@
 
 - Keep the footwear rule from the lock table and name any version that breaks it instead of silently using it.
 
-- Name one signature move in the table and use it exactly once per Short episode, at the main Drop — never in any other segment. In a long-form location tour, use it only at anchor stations (first, middle climax, last); other stations end with a rotating finisher (spin-stop, point at the camera, hair flip alone, freeze pose). Non-signature segments must say in the prompt: hands stay below shoulder height, no hands above the head, no heart gesture.
+- Name one signature move in the table and use it exactly once per Short episode, at the main Drop. Never in any other segment. In a long-form location tour, use it only at anchor stations (first, middle climax, last). Other stations end with a rotating finisher (spin-stop, point at the camera, hair flip alone, freeze pose). Non-signature segments must say in the prompt: hands stay below shoulder height, no hands above the head, no heart gesture.
 
 - Make the full music track before you generate the picture and use the audio as the timing authority for cuts and drops.
 
@@ -38,20 +38,23 @@
 
 - Extract frames at one, three, five, seven and nine seconds from every segment and check each one before you move on.
 
-- Check hand height in the frames of every segment: no hand above the head anywhere except the single signature move where the format calls for it. A segment that renders as standing sway and arm-waving fails even if its prompt named a different move — regenerate it with explicit movement-form wording (jump, spin, squat, side travel) and full body in frame.
+- Check hand height in the frames of every segment: no hand above the head anywhere except the single signature move where the format calls for it. A segment that renders as standing sway and arm-waving fails even if its prompt named a different move. Regenerate it with explicit movement-form wording (jump, spin, squat, side travel) and full body in frame.
 
 - Check that the hair colour stays natural and is not tinted by the scene lighting and that background signs carry no readable invented text.
 
 - Shift the cut window when the signature move lands off the expected second, so the best five seconds include the move.
 
-## Dance variety, hand height, and beat alignment (user-set standards, 2026-11-29)
+## Dance variety, hand height, and beat alignment
 
 These came from the user after EP20: "the dances are always the same few moves" and "basically it's just hands making a heart above the head". They are acceptance rules, not suggestions.
 
 - Judge moves by rendered movement form, not by prompt wording. The generation model collapses varied prompts into standing sway plus arm-waving, so every Short episode must cover at least 4 of these 6 distinct forms across its segments: spin (full turn, back-to-camera frame is expected), jump (feet clearly off the ground), level change (squat to floor touch, half-kneel, rise), travel (side-step or grapevine crossing the frame), footwork close-up or low angle (high kick, cross-step, heel-toe), freeze (held pose ending). Camera must vary too: at least one low angle and one push-in or orbit per episode, never six front medium shots in a row.
-- Hands rule: the signature heart appears exactly once per Short (at the main Drop) and only at anchor stations in long-form. Every other segment is checked for hands above the head; a segment with any hand above the head fails and is regenerated. Prompt wording for non-signature segments: hands stay below shoulder height, no hands above head, no heart gesture.
-- Beat-mapped editing: the music is synthesized by us, so its beat grid is known exactly — export a beat table from the music script and use it as the cutting authority. Choose each segment's in-point so the lead move's peak (jump landing, spin stop, squat bottom, kick extension) lands on a downbeat; put all cuts on beat lines; the signature heart's freeze frame must sit on the main Drop's first beat, with a freeze or hesitation inside the silence gap just before it. Small speed changes (within ±20%) are allowed to pull a peak onto the nearest beat. Deliver a beat-alignment table with each segment's peak time, target beat, and error in milliseconds.
-- Music beat engineering (卡点工程）: every 60-second track must contain at least 3 Drops plus one optional fake drop (fake Impact after a gap, then the real Drop). Before each Drop, a 0.3–0.4 s true-silence gap, verified sample-level silence. The first beat of every Drop carries an Impact hit (low boom + kick + crash). Builds use a snare roll accelerating 8th → 16th → 32nd notes into the gap. Place an anchor every 4 bars, rotating Impact / stab chord / reverse cymbal, and write the anchors into the beat table as edit targets. Include one halftime contrast section or fake drop per track. Melody layer: short offbeat stabs lead, pads kept low. Record the standard in ~/workspace/djdance-music/style-rotation.md.
+
+- Hands rule: the signature heart appears exactly once per Short (at the main Drop) and only at anchor stations in long-form. Every other segment is checked for hands above the head. A segment with any hand above the head fails and is regenerated. Prompt wording for non-signature segments: hands stay below shoulder height, no hands above head, no heart gesture.
+
+- Beat-mapped editing: the music is synthesized by us, so its beat grid is known exactly. Export a beat table from the music script and use it as the cutting authority. Choose each segment's in-point so the lead move's peak (jump landing, spin stop, squat bottom, kick extension) lands on a downbeat. Put all cuts on beat lines. The signature heart's freeze frame must sit on the main Drop's first beat, with a freeze or hesitation inside the silence gap just before it. Small speed changes (within ±20%) are allowed to pull a peak onto the nearest beat. Deliver a beat-alignment table with each segment's peak time, target beat, and error in milliseconds.
+
+- Music beat engineering (卡点工程）: every 60-second track must contain at least 3 Drops plus one optional fake drop (fake Impact after a gap, then the real Drop). Before each Drop, a 0.3 to 0.4 s true-silence gap, verified sample-level silence. The first beat of every Drop carries an Impact hit (low boom + kick + crash). Builds use a snare roll accelerating 8th to 16th to 32nd notes into the gap. Place an anchor every 4 bars, rotating Impact / stab chord / reverse cymbal, and write the anchors into the beat table as edit targets. Include one halftime contrast section or fake drop per track. Melody layer: short offbeat stabs lead, pads kept low. Record the standard in ~/workspace/djdance-music/style-rotation.md.
 
 ## Repair drift by forking from the nearest good segment
 
@@ -83,6 +86,18 @@ These came from the user after EP20: "the dances are always the same few moves" 
 
 - Check the peak audio level and deliver a version with no clipping.
 
+## Keep the daily long separate from dance longs
+
+- Treat this skill as the dance Shorts and instrumental dance long format only.
+
+- Remember that the daily long for this channel is an original song long, not a dance compilation or a city tour cut from Shorts segments.
+
+- Do not propose a dance compilation long as the daily long when a song long is owed.
+
+- Do not report the daily cadence complete on Shorts alone while the song long is still missing.
+
+- Route the song long to the sung song production workflow, with the locked singing voice and original lyrics.
+
 ## Deliver a file the user can download and use
 
 - Tell the user the file name, exact duration, format, music tempo and outfit before you send the file.
@@ -91,11 +106,13 @@ These came from the user after EP20: "the dances are always the same few moves" 
 
 - Check the file size before you send it and offer a compressed copy alongside the full file when the full file is large.
 
-- Deliver finished videos into the user's Google Drive folder 「Nana待发布」 (upload the full-quality file; this is the default delivery route since 2026-11-29, because chat attachments and remote-storage links download too slowly on the user's phone). Then tell the user the file name in chat; do not send the video as a chat attachment or a storage link unless they ask for one.
+- Deliver finished videos into the user's Google Drive folder 「Nana待发布」 (upload the full-quality file. This is the default delivery route since 2026-11-29, because chat attachments and remote-storage links download too slowly on the user's phone). Then tell the user the file name in chat. Do not send the video as a chat attachment or a storage link unless they ask for one.
 
 - Ask the user to pick when two finished versions exist and one breaks a lock, and name the break in the question.
 
-- Include in every publish pack a reminder to set the Related video in YouTube Studio to the world-tour long video at https://youtu.be/1E3CEHzEUxg, so Shorts traffic funnels to long-form. This is the current traffic strategy, agreed 2026-11-28 when the long videos had almost no views, and it stays until the channel has enough subscribers to drive long-form on its own.
+- Do not ask the user to set a Related video manually in YouTube Studio.
+
+- The user declined that manual step, so watch hours must come from the long videos and their titles instead of a Studio setting.
 
 ## Available connectors
 
