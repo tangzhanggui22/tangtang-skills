@@ -1,32 +1,54 @@
 # Comedy Video Making
 
-## Study the reference before you build
+## Lock the premise and dissect the actual reference
 
-- Watch any recording the user sends before you build anything and name its format in your reply.
+- State the premise in one plain sentence a first time viewer can grasp within three seconds before you write a script or generate a shot.
 
-- Ask for a screen recording or a few stills when a link will not play outside its own app and do not keep retrying the same link after one failed attempt.
+- Stop and fix the premise when that sentence needs background explanation, because technique cannot rescue a show nobody can identify at a glance.
 
-- Ask one concrete question when the reference format is unclear and use the answer to choose between animated clips and still sticker scenes.
+- Watch the actual reference file frame by frame before you lock duration, aspect ratio, shot count, dialogue level or ending shape.
 
-## Build in batches with a clear resume point
+- Never infer the format from a cover, title or thumbnail when the video itself will not play.
 
-- Tell the user before you start that each generated clip lasts about 10 seconds and each message holds at most 6 clips, so a longer video arrives in about one minute batches.
+- Ask for the file or a few stills when a link will not play outside its own app and do not keep retrying the same link after one failed attempt.
 
-- Deliver each batch as one stitched part, name the part and the file, and state how much time remains and what the user says to continue.
+- Record what the dissection proves about hook timing, shot rhythm, gag escalation, sound effects and title wording, and mark anything unproven as unproven.
 
-- Keep the same characters, visual style, voices and subtitle style across every batch of one video.
+- Borrow the reference formula only and write original characters, gags, script and dialogue.
 
-## Match the meme short drama format
+## Design characters that survive every shot
 
-- Build a meme short drama from mostly still sticker characters on real photo backgrounds and carry the story with dialogue, name labels and large subtitles.
+- Give each lead a silhouette a viewer can recognise at thumbnail size plus signature details that appear in every shot.
 
-- Do not replace that still format with animated AI clips unless the user asks for animation.
+- Build a three view sheet and an expression set before episode production and get the design approved before you shoot a full episode.
 
-- Write an original script and original characters for the drama and do not copy the reference images or dialogue.
+- Keep the same characters, visual style, voices and subtitle style across every batch and episode of one series.
+
+- Check each generated shot against the character sheet and reshoot only the shots where faces, markings, costume or signature details drift.
+
+## Pass the keyframe gate before you animate
+
+- Approve keyframes for the whole episode before you spend generation quota on moving shots.
+
+- Build one clear story line per episode with a hook in the first two to three seconds and a new beat at least every fifteen seconds.
+
+- Escalate a slapstick gag at least three times along one chase or conflict line and end on the reversal or freeze rather than closing filler.
+
+- Use truly moving shots and reject static slow pushes presented as action.
+
+- Keep signs, labels and background text out of frame or legible, and reject shots with garbled text.
+
+- Write the title so it spells out the gag chain the viewer is about to watch.
+
+- Do the watch time maths before locking episode length, and plan vertical cuts and a later compilation when short episodes alone cannot bank viewing hours.
+
+## Match the chosen format and voice
+
+- Build a meme short drama from mostly still sticker characters on real photo backgrounds and carry the story with dialogue, name labels and large subtitles when that is the dissected reference format.
+
+- Do not replace a still reference format with animated clips, or an animated reference format with stills, unless the user asks for the change.
 
 - Split a long subtitle line into two short lines so the text stays inside the frame.
-
-## Match the voice to the reference
 
 - Measure the median pitch of a supplied reference recording and compare it with your own narration before you remake a voice the user rejects.
 
@@ -36,11 +58,17 @@
 
 - Say plainly that a pitch shift approximates the feel of the reference and does not copy a specific real voice.
 
-## Assemble and check the result
+## Deliver in batches and watch before upload
 
-- Add a sound effect at each story beat where the reference uses one and keep background music low enough that dialogue stays clear.
+- Tell the user before you start how long each generated clip lasts and how many clips one message holds, so a longer video arrives in named batches with a clear resume point.
 
-- Check the exact duration, the vertical frame, subtitle readability and audio sync before you deliver the file.
+- Deliver each batch as one stitched part, name the part and the file, and state how much time remains and what the user says to continue.
+
+- Add a sound effect at each story beat where the reference uses one and keep background music low enough that dialogue and effects stay clear.
+
+- Watch the whole finished episode yourself before delivery or upload and reject or reshoot anything below the premise, movement, character, text and voice gates above.
+
+- Check the exact duration, the aspect ratio the reference actually used, subtitle readability and audio sync before you deliver the file.
 
 - Tell the user what is original, what matches the reference and what still needs a next batch or a decision.
 
@@ -55,3 +83,5 @@
 - Offer a shorter demo first when the user is unsure about a new format and let the demo settle the format before you build the full length.
 
 - Offer a voice test with one line per character when the user cares about the voice and let the user pick the pitch before you render the whole video.
+
+- Use `muse.skill_search` for reference teardown, character identity locking and short drama preproduction when a comedy episode needs those deeper methods.
