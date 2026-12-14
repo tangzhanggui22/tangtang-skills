@@ -1,0 +1,5 @@
+name: "muse_xkit"
+title: "muse-xkit"
+description: "Keyword-search X, read X trends and keyword velocity via free public channels (FxEmbed, Nitter, Exa anonymous). Four rate-limit-bypass search legs are hard-disabled in code; hot lists and paid Grok/Weir channels are off. Known post/author reads stay with x-post-reader."
+category: "Work and knowledge"
+include_in_prompt: true
