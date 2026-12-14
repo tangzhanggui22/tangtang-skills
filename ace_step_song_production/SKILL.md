@@ -10,7 +10,7 @@
 
 - Rotate the style from the previous song and note the tempo, key and drop plan in the song brief.
 
-- Plan one quiet bridge that builds into an explosive final chorus with the highest notes of the song.
+- Bring a singable chorus hook in early, then plan one quiet bridge that builds into an explosive final chorus with the highest notes of the song.
 
 ## Generate and verify every written line
 
@@ -47,6 +47,24 @@
 - Name every missing or unconfirmable line in your delivery note instead of letting the user find it.
 
 - Deliver the finished song file with its title, duration, tempo and style in your message.
+
+## Make the song long pass the catchy and on-stage gate
+
+- Check the filmed and uploaded song list in memory before you pick a song for a long, and say in your note that you checked it. Never reshoot or re-upload a song that already has a filmed version.
+
+- Pick a genuinely catchy song for the long, with a bright tempo, a singable repeated hook and the chorus arriving early. A complete lyric sheet does not rescue a weak song.
+
+- Put the singer on stage singing with a band or instruments behind the singer. A lyric card or lyric visual with no singer performing does not count as the daily song long.
+
+- Check available memory before a new generation run and treat a run that needs more memory than the machine has as blocked, not as a reason to loop.
+
+- When new generation is blocked, pick an already generated song that is unfilmed and passes the catchy gate instead of stalling the daily long.
+
+- Report the long as missing when no available song passes the gate, rather than padding the slot with a weak song.
+
+- Deliver the Mandarin and Cantonese versions as separate longs when the user asked for Chinese original songs in both languages.
+
+- Name any substitution in the delivery note and say new songs will wait until memory allows generation.
 
 ## Available connectors
 
