@@ -1,25 +1,25 @@
 name: comedy_video_making
 title: Comedy Video Making
-description: Make short comedy cartoons and meme short dramas in batches that match a supplied reference format and voice.
+description: Make short comedy cartoons, animal slapstick episodes and meme short dramas that match a supplied reference format and voice and pass a pre-upload quality gate.
 category: Creation
 include_in_prompt: false
 skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - message:ff673bf0-fde6-4035-8c1a-76127e4a85a8
-  - message:ae47e9f6-7fff-4c24-85ae-2673ee6663da
-  - message:4bc7c8d8-a5f0-410b-ad7c-50a2a3f27ec8
-  - message:e2bfbce2-8a6b-476a-990d-625109e7183c
-  - message:7b91e92d-8807-4063-9926-ac93135997eb
-  - runtime-child:238e67d5-e692-5584-9bc8-3e1a6984134e
-  - runtime-child:3cb7c3a6-5905-5b3b-8652-df6c9ebc2a0d
+  - message:e43c510b-f0a1-482e-98d6-956400152b64
+  - message:8ef68042-691b-4c52-b66c-1ff0f1d4599d
+  - message:1d56b928-44c2-4662-81e6-0862a8e5d080
+  - message:ab3655d1-fabb-4543-967c-7c6a96017da4
+  - message:e801446e-17f5-42c9-b406-61e8ee9981f9
+  - message:c5aa80d1-9e0c-410c-92df-cd455273693d
+  - message:33e28bb9-da2c-43fb-8ada-73f29a9b7b71
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: First delivered versions match the reference format and voice without a format or voice remake in most subsequent comedy video tasks in the window, and no WeChat link is retried after a failed open.
-    window_days: 30
+    success_criterion: In the window, comedy episodes are built only after the actual reference file is dissected and keyframes pass review, and no delivered or uploaded episode is rejected or set private for an unclear premise, wrong format, static shots, character drift or garbled text.
+    window_days: 14
   needs_review: false
-  rationale: 'On 2026-11-17 the first meme short drama used animated AI clips and the user replied that it was not the same, so it was remade as still sticker cats on real photo backgrounds with per character voices and subtitles. The two minute version was then rejected for voice, with the user saying the reference voice is what makes it funny, and the fix measured the reference at about 308 Hz median against the delivered 246 Hz and pitch raised the voices. The same day also produced two multi batch comedy cartoons under the 6 clip per message limit, with part 2 of one still pending. No existing skill covers this method: skill search for meme short drama and video with voiceover found only avatar dance videos, podcast and transcription skills. The deterministic repeated handoff suppression candidates were reviewed and not proposed here because they concern objective trigger cadence, which is policy and out of scope for a skill or connector doc.'
-  review_after: 2026-12-17T17:04:27.942540+00:00
-  reviewed_at: 2026-11-17T17:04:27.942540+00:00
-  run_id: sirun_0060c735103747389b73b69d417c526a
+  rationale: 'New evidence distinct from the skill original meme format finding: the user judged the uploaded work poor in every respect (message:e43c510b-f0a1-482e-98d6-956400152b64), three episodes were set private leaving the channel empty (message:8ef68042-691b-4c52-b66c-1ff0f1d4599d), and the user said the premise itself was not clear (message:1d56b928-44c2-4662-81e6-0862a8e5d080). The replacement animal slapstick format was first guessed from a cover and title, then corrected by dissecting the actual file the user supplied (message:e801446e-17f5-42c9-b406-61e8ee9981f9) after the user confirmed that kind of comedy (message:ab3655d1-fabb-4543-967c-7c6a96017da4), and the user separately required careful character design (message:33e28bb9-da2c-43fb-8ada-73f29a9b7b71). The current managed comedy_video_making text still defaults to still sticker batches and checking a vertical frame, which would steer the next comedy task back toward the rejected shape. I searched the catalog and read reference_video_teardown and short_drama_preproduction, which cover teardown and preproduction in depth but are unmanaged and do not carry this comedy delivery gate, so the fix belongs in the managed comedy skill as one update preserving its meme and voice methods, include_in_prompt false and learning history. Other surfaces checked and not proposed: the remaining managed skills are inside their measurement windows with no distinct new mechanism, the 120 tool and subagent failures carry tool names and call ids without error detail, transcripts are empty, and the repeated handoff suppression hypotheses concern objective cadence rather than a skill or connector doc.'
+  review_after: 2026-12-24T17:00:58.650718+00:00
+  reviewed_at: 2026-12-10T17:00:58.650718+00:00
+  run_id: sirun_06120159227f4d9883c31431b09145fa
