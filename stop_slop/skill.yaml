@@ -1,0 +1,5 @@
+name: "stop_slop"
+title: "Stop Slop"
+description: "Remove AI writing patterns from English outward-facing prose (YouTube descriptions, blog posts, copy). Adapted from hardikpandya/stop-slop (MIT); deliberate rhetoric in lyrics/titles is exempt."
+category: "Work and knowledge"
+include_in_prompt: true
