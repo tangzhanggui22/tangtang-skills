@@ -1,0 +1,8 @@
+name: multi_agent_production_room
+title: Multi Agent Production Room
+description: Coordinate a room of collaborating agents with fixed owners per production line, honest active counts and inventory cleared in episode order, so finished work ships instead of paper work piling up.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
