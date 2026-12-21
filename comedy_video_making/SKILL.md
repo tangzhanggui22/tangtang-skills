@@ -40,7 +40,7 @@
 
 - Write the title so it spells out the gag chain the viewer is about to watch.
 
-- Do the watch time maths before locking episode length, and plan vertical cuts and a later compilation when short episodes alone cannot bank viewing hours.
+- Do the watch time maths before locking episode length, and plan vertical cuts and a later compilation when short episodes alone cannot bank viewing hours, but make those cuts only after the first episode passes the user verdict below.
 
 ## Match the chosen format and voice
 
@@ -71,6 +71,20 @@
 - Check the exact duration, the aspect ratio the reference actually used, subtitle readability and audio sync before you deliver the file.
 
 - Tell the user what is original, what matches the reference and what still needs a next batch or a decision.
+
+## Get the user verdict on the first finished episode
+
+- Treat the first finished episode of a new format or series as a sample, even when the character designs and keyframes were already approved.
+
+- Show that finished episode to the user and wait for their verdict before any public upload, vertical cuts or scaling into later episodes, because approved designs do not prove the finished episode is good.
+
+- Hold later episode production at cheap preparation until the verdict lands, so a rejected first episode does not leave dozens of paper episodes built on an unproven format.
+
+- Compare the finished episode against the reference side by side and name its weakest points plainly, instead of presenting your own checklist pass as proof of quality.
+
+- Stop the line when the user rejects the sample, archive the materials, and do not re-upload, expand or pitch a replacement until the user gives a new direction.
+
+- Carry out a private or delete order at once and verify the channel state afterwards, rather than arguing for the work or quietly keeping it public.
 
 ## Available connectors
 
