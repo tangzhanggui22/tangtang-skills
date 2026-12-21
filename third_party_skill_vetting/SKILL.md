@@ -46,6 +46,20 @@
 
 - Keep credentials, tokens and personal facts out of the adapted skill, and keep account setup in the connector flow rather than in skill text.
 
+## Evaluate free compute before proposing it
+
+- Check what already runs before proposing a new host or unlocking a dormant account. A relay, assembly machine or notebook that already works makes the new option a backup at most, and say so instead of presenting it as a need.
+
+- Match the hardware to the job from the provider's own free tier terms. Generation needs a GPU with enough memory for the model, and a free CPU host fits assembly, subtitles, transcoding and uploads rather than generation.
+
+- Price the free tier honestly, including any card requirement, auto charge after the free credit and the verification step that unlocks the GPU, and rank only providers that are genuinely free to start.
+
+- Keep one account per provider and run inside its free rules. Never stack accounts, use a free SMS or temporary email service, or bypass a verification gate to reach more quota.
+
+- Stop at a phone or identity verification step for the user's own tap, and when the user shelves a provider after a failed verification, switch to the agreed fallback instead of pushing another entry point.
+
+- Treat paid GPU prices as information only while the user's rule is free only, and give the hourly and realistic monthly cost so the user can judge later.
+
 ## Test and report the result
 
 - Run a harmless local test after adapting, such as a dry run, a sample file or a read only check, and report what the test actually proved.
