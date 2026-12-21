@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NodeKit 节点工具</title>
+<style>body{font-family:system-ui,sans-serif;max-width:860px;margin:24px auto;padding:0 16px;line-height:1.5}
+textarea{width:100%;height:150px}button{margin:6px 6px 6px 0;padding:8px 14px}
+pre{background:#111;color:#eee;padding:12px;overflow:auto;white-space:pre-wrap}
+.warn{background:#fff3cd;border:1px solid #e6c200;padding:10px;border-radius:8px}</style></head>
+<body><h1>NodeKit 节点工具</h1>
+<p class="warn">只管理你自己手里的节点。免费/共享节点流量经过陌生人网络，<b>切勿登录重要账号或支付</b>。本面板只跑在本机。</p>
+<textarea id="text" placeholder="粘贴节点链接（每行一条）、base64 订阅，或 WireGuard .conf 全文"></textarea><br>
+<button onclick="call('/api/parse')">解析去重</button>
+<button onclick="call('/api/speed')">TCP 测速</button>
+<select id="fmt"><option>clash</option><option>singbox</option><option>links</option><option>sub</option><option>wireguard</option></select>
+<button onclick="exp()">导出配置</button>
+<a href="/nav">资源导航</a>
+<pre id="out">就绪</pre>
+<script>
+const out=document.getElementById('out');
+async function post(path,extra){const r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},
+body:JSON.stringify({text:document.getElementById('text').value,...extra})});return r.text();}
+async function call(path){out.textContent='处理中…';out.textContent=await post(path,{});}
+async function exp(){out.textContent=await post('/api/export',{format:document.getElementById('fmt').value});}
+</script></body></html>

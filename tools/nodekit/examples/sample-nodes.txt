@@ -1,0 +1,8 @@
+ss://YWVzLTI1Ni1nY206RVhBTVBMRS1QQVNTV09SRA@ss.example.invalid:8388#%E7%A4%BA%E4%BE%8BSS
+ss://YWVzLTI1Ni1nY206RVhBTVBMRS1QQVNTV09SRA@ss.example.invalid:8388#%E7%A4%BA%E4%BE%8BSS
+vmess://eyJ2IjogIjIiLCAicHMiOiAiXHU3OTNhXHU0ZjhiVk1lc3MiLCAiYWRkIjogInZtZXNzLmV4YW1wbGUuaW52YWxpZCIsICJwb3J0IjogIjQ0MyIsICJpZCI6ICIwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDEiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgImhvc3QiOiAiY2RuLmV4YW1wbGUuaW52YWxpZCIsICJwYXRoIjogIi93cyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ2bWVzcy5leGFtcGxlLmludmFsaWQifQ==
+vless://00000000-0000-0000-0000-000000000002@vless.example.invalid:443?security=tls&sni=vless.example.invalid&type=tcp#示例VLESS
+trojan://EXAMPLE-PASSWORD@trojan.example.invalid:443?sni=trojan.example.invalid#示例Trojan
+hy2://EXAMPLE-PASSWORD@hy2.example.invalid:443?sni=hy2.example.invalid#示例Hysteria2
+socks5://example-user:EXAMPLE-PASSWORD@127.0.0.1:1080#示例SOCKS5
+# 上面全是示例假节点（example.invalid / EXAMPLE-PASSWORD），换成你自己的
