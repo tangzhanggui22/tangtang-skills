@@ -1,0 +1,8 @@
+name: html5_game_portal_submission
+title: HTML5 Game Portal Submission
+description: Package, submit and track small HTML5 games on game portals and storefronts, with portal SDK and asset rules checked before the console opens and a clean file pick handoff when uploads need the user.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
