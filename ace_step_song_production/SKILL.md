@@ -56,7 +56,9 @@
 
 - Put the singer on stage singing with a band or instruments behind the singer. A lyric card or lyric visual with no singer performing does not count as the daily song long.
 
-- Check available memory before a new generation run and treat a run that needs more memory than the machine has as blocked, not as a reason to loop.
+- Check available machine memory before a new generation run and treat a run that needs more than the machine has as blocked, not as a reason to loop.
+
+- Count unfilmed songs that pass the catchy gate against the daily long rate and keep several days of buffer. Start the next generation batch, or ask for the user tap it needs, while buffer remains, not on the day the last unfilmed song is used.
 
 - When new generation is blocked, pick an already generated song that is unfilmed and passes the catchy gate instead of stalling the daily long.
 
@@ -64,7 +66,7 @@
 
 - Deliver the Mandarin and Cantonese versions as separate longs when the user asked for Chinese original songs in both languages.
 
-- Name any substitution in the delivery note and say new songs will wait until memory allows generation.
+- Name any substitution in the delivery note and say when the next generation batch will restore the buffer.
 
 ## Available connectors
 
