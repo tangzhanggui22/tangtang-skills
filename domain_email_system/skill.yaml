@@ -1,6 +1,6 @@
 name: domain_email_system
 title: Domain Email System
-description: Build a receive first email system on the user's own domains with catch all routing, a unified web inbox and a plain copyable address that keeps working without the assistant online.
+description: Build a receive first email system on the user's own domains with catch all routing and a unified web inbox, and add sending mailboxes with DNS verification and one at a time password handoff, keeping a plain copyable address that works without the assistant online.
 category: Communication
 include_in_prompt: false
 skill_improvement:
