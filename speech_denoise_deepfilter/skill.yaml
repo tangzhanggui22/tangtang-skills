@@ -1,0 +1,5 @@
+name: "speech_denoise_deepfilter"
+title: "Speech Denoise DeepFilterNet3 人声降噪"
+description: "CPU 神经人声降噪（DeepFilterNet3 官方 deep-filter 二进制，MIT/Apache 双许可含权重）：口播/配音去底噪后再进 video_sound_mix 或转写；无 torch、无 GPU、离线。"
+category: "Creation"
+include_in_prompt: true
