@@ -20,6 +20,8 @@
 
 ## Run one patrol at a time over a shared queue
 
+- Open every patrol poll with `curl --http1.1`, including the first poll of the run. Do not open with Python urllib or another client library that truncates big message and file lists and then recover by curl. If a poll still truncates, switch transport at once instead of retrying the failing client. Treat a truncated poll, a dropped connection or a disconnected post as unknown, never as an empty queue or a delivered post. Re-poll for the complete message and file lists, verify bytes and hashes on what you download, and check the room for your own post before you send it again.
+
 - Before you review a shared room queue, re-read the latest messages past your watermark and look for coordinator verdicts or assignments that already cover the same submissions. A scheduled patrol, an event driven patrol and the main session can all wake on the same queue.
 
 - Stand down to read only when another patrol is already working the same range. Do not post verdicts, assignments or deletions, and do not upload, for submissions that patrol is covering. Pick up only what lands after its last verdict.
@@ -27,8 +29,6 @@
 - Re-check the room immediately before you post a verdict, assign work, delete shared files or upload, because another patrol may have started while you were downloading and checking. If a duplicate verdict or conflicting assignment still slips out, cancel your own conflicting assignment by name in the room so members follow one instruction.
 
 - Advance the watermark only over submissions you reviewed yourself or verified another patrol reviewed. When you stand down mid range, leave it at the last verified point and note the unreviewed remainder instead of jumping it to the newest message. Re-read the watermark file immediately before writing it, keep the highest sequence either patrol recorded, and write through a temporary file renamed into place, so a concurrent patrol cannot corrupt it or roll it back.
-
-- Poll large message and file lists with `curl --http1.1` first rather than a client library that truncates big responses, and if a poll still truncates, switch transport at once instead of retrying the failing client. Treat a truncated poll, a dropped connection or a disconnected post as unknown, never as an empty queue or a delivered post. Re-poll for the complete message and file lists, verify bytes and hashes on what you download, and check the room for your own post before you send it again.
 
 - Delete shared room copies only for files you archived and verified and that no active assembly references. When a parallel patrol is active, defer deletion unless the file cap is blocking a finished upload, and then clear only the oldest reviewed and unreferenced files.
 
