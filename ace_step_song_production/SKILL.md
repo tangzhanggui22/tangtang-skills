@@ -12,6 +12,22 @@
 
 - Bring a singable chorus hook in early, then plan one quiet bridge that builds into an explosive final chorus with the highest notes of the song.
 
+## Generate on a free cloud GPU when local memory blocks
+
+- Check free machine memory before a local run. When a run needs more than the machine has, move the batch to a free cloud GPU notebook in the user's own signed-in browser instead of looping locally or waiting for memory to free up.
+
+- Bake the known notebook fixes in before the user is asked to click anything. Call tools such as uv from the path the installer actually used or plain from PATH, never a hard-coded home bin path, and set MPLBACKEND=Agg on the generation command so a headless virtual environment does not inherit the notebook plotting backend.
+
+- On a pre-Ampere GPU such as a T4, expect float16 generation to overflow into NaN latents. Do not rely on a dtype environment variable alone, because the ACE-Step 1.5 build tested on 2026-12-22 ignored it and still forced float16. Patch the dtype to bfloat16 after service initialization, confirm the log says the switch happened, and only then run the batch.
+
+- Warn the user up front that each new notebook or reconnected session asks for one Drive authorization click, and reuse an already authorized session whenever one is alive. Terminate stale sessions before Run all, because too many active sessions blocks the new run and each fresh notebook costs another click.
+
+- When the user says they are going to sleep or not to call them to click, treat that as absolute. Keep fixing and rerunning inside the authorized session, park any step that truly needs a new click, and report only the finished result.
+
+- Verify the stitched full master and preview for every song in the cloud drive folder before reporting the batch done. A notebook autosave warning is about the notebook file and does not by itself mean the audio failed to save.
+
+- Deliver a batch for the user ear verdict as one levelled chorus preview montage with timestamps, so they can answer with the numbers they like instead of opening every file. Do not send songs to distribution or film song longs before that verdict.
+
 ## Generate and verify every written line
 
 - Generate the song section by section and keep the written lyric sheet beside the audio while you check it.
@@ -56,11 +72,9 @@
 
 - Put the singer on stage singing with a band or instruments behind the singer. A lyric card or lyric visual with no singer performing does not count as the daily song long.
 
-- Check available machine memory before a new generation run and treat a run that needs more than the machine has as blocked, not as a reason to loop.
-
 - Count unfilmed songs that pass the catchy gate against the daily long rate and keep several days of buffer. Start the next generation batch, or ask for the user tap it needs, while buffer remains, not on the day the last unfilmed song is used.
 
-- When new generation is blocked, pick an already generated song that is unfilmed and passes the catchy gate instead of stalling the daily long.
+- When new generation cannot run even on the cloud route, pick an already generated song that is unfilmed and passes the catchy gate instead of stalling the daily long.
 
 - Report the long as missing when no available song passes the gate, rather than padding the slot with a weak song.
 
@@ -76,6 +90,6 @@
 
 ## Alternatives for better results
 
-- Offer a short chorus sample first when a new voice or style is untested and let the user judge it by ear.
+- Offer one short chorus sample first when a new voice or style is untested, before generating a full batch in it, and let the user judge it by ear.
 
 - Offer a lyric only review before generation when the theme is new and the user wants to steer the story.
