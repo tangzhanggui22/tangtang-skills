@@ -1,6 +1,6 @@
 name: music_distribution_handoff
 title: Music Distribution Handoff
-description: Submit original songs to a music distributor one at a time in a clear user handoff, and verify each release enters review.
+description: Submit original songs to a music distributor one at a time in a clear user handoff, and verify each release enters review and actually goes live on streaming services.
 category: Media
 include_in_prompt: false
 skill_improvement:
