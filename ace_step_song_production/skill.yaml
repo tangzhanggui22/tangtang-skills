@@ -1,6 +1,6 @@
 name: ace_step_song_production
 title: ACE-Step Song Production
-description: Produce original sung songs with a locked voice and verify every written lyric line before delivery.
+description: Produce original sung songs with a locked voice locally or on a free cloud GPU notebook, and verify every written lyric line before delivery.
 category: Creation
 include_in_prompt: false
 skill_improvement:
