@@ -8,6 +8,8 @@
 
 - Fix the outfit cadence in the table and keep it, such as one outfit for three short episodes or one outfit for each station in a location tour.
 
+- Open the actual reference before you lock anything to it, such as a cover, keyframe or pack image, and confirm it visibly shows the character and outfit being locked. A graphic only cover with no character in it is not an outfit basis, so void any "as shown on the cover" wording and write one explicit outfit specification for the whole series instead.
+
 - Keep the footwear rule from the lock table and name any version that breaks it instead of silently using it.
 
 - Name one signature move in the table and use it exactly once per Short episode, at the main Drop. Never in any other segment. In a long-form location tour, use it only at anchor stations (first, middle climax, last). Other stations end with a rotating finisher (spin-stop, point at the camera, hair flip alone, freeze pose). Non-signature segments must say in the prompt: hands stay below shoulder height, no hands above the head, no heart gesture.
