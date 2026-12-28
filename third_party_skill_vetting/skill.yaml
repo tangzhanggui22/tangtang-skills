@@ -1,6 +1,6 @@
 name: third_party_skill_vetting
 title: Third Party Skill Vetting
-description: Vet and safely adapt third party skills and tools for learning, checking source, license, account risk and dangerous defaults before any install.
+description: Vet and safely adapt third party skills, tools and shared links for learning, reading each post with its comments and analysing its video and audio before a verdict, checking exact identity, source, license, account risk and dangerous defaults before any install, and collect shared free resources into easy tutorials even when the main accounts will not use them.
 category: Learning and customization
 include_in_prompt: false
 skill_improvement:
