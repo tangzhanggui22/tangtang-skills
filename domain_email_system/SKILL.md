@@ -26,6 +26,18 @@
 
 - Label a panel or webmail interface as a shell until real mail lands in it, and never present a finished looking interface as a working mailbox.
 
+## Add sending without breaking receiving or losing passwords
+
+- Point one domain's mail records at one provider only. Adding a sending provider to a domain that already receives through catch all routing replaces that receiving, so dedicate a separate domain to sending mailboxes and leave the receiving domains untouched.
+
+- Add every record the sending provider lists, usually MX, SPF, DKIM and DMARC, exactly as shown, then verify each one on public DNS rather than trusting the panel display. When public DNS is correct but the provider still reports the records not found, wait and recheck instead of re-adding or changing records, because provider detection can lag well behind propagation.
+
+- Treat a promotional free plan claim as unconfirmed until the account itself shows the plan. When the dashboard has no plan or billing page, report the docs claim, the limits and that no payment was taken, and say plainly that the plan name cannot be confirmed inside the account.
+
+- Check the password model before creating a batch of mailboxes or promising any password scheme. Confirm whether creation and admin reset allow a custom or shared password, or only auto generated passwords shown once.
+
+- When passwords are auto generated and shown once, create or reset one mailbox at a time and keep the popup open until the user confirms that password is saved. Track confirmed and unconfirmed saves per mailbox, because handing back the browser or the user closing it confirms nothing, and never declare every mailbox usable while some saves are unconfirmed. Name the reset path for the unconfirmed ones instead.
+
 ## Prove it with real test mail
 
 - Send test mail from an outside account to a prefix that was never created on each domain, and confirm it arrives in every destination the user will read.
