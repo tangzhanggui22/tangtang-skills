@@ -46,9 +46,9 @@
 
 - Keep a ledger with one row per game per portal. Record status, submission date, dashboard link or game id, build version submitted, QA warnings, and any fixed build waiting to replace it.
 
-- Extend the recurring review check to every new submission the day it is made, not only the first game on the portal. A check that cannot reach the dashboard reports itself incomplete, never as no change.
+- Extend the recurring review check to every new submission the day it is made, not only the first game on the portal. A check that cannot reach the dashboard reports itself unverified, never as no change.
 
-- Reach a Google sign-in dashboard through the browser where the user is already signed in before asking them to type a password anywhere. When a saved login fails in the cloud browser, try the user's own paired browser next, and ask for a password takeover only when that route is unavailable or also fails. A public game page returning not found proves only that the game is not live, never whether it was rejected or is still in review.
+- Open a Google sign-in dashboard in the user's own signed-in browser first, including for a scheduled review check, and do not open it in the cloud browser first only to stop at the sign-in wall. Ask for a password takeover only when that route is unavailable or also fails. A public game page returning not found proves only that the game is not live, never whether it was rejected or is still in review.
 
 - Report submitted, in review, approved and rejected as distinct states, and check the dashboard directly rather than relying on email alone. Tell the user the result when it changes and stay quiet when nothing changed, if that is the agreed cadence.
 
