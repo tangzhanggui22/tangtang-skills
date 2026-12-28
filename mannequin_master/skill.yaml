@@ -1,0 +1,5 @@
+name: "mannequin_master"
+title: "Mannequin Master 白模制作"
+description: "把视频片段做成红白模绿幕动作母版：拆镜/硬切/动作表/提示词/验收/校红/拼接（本地 ffmpeg 免费）；视频参考生成为付费可选步，先报价。适配自 DASungta/mannequin-master (MIT)，未收 mocap 非商用与 YOLO/RVM 重依赖。"
+category: "Creation"
+include_in_prompt: true
